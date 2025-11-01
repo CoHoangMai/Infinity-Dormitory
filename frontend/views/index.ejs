@@ -5,16 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title><%= title %></title>
   <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/home.css" />
 </head>
-<body>
-  <header class="nav">
-    <a href="/">Trang chủ</a>
-    <a href="pages/register.html">Đăng ký KTX</a>
-    <a href="pages/student-login.html">Đăng nhập Sinh viên</a>
-    <a href="pages/admin-login.html">Đăng nhập Quản lý</a>
-  </header>
+<body class="home">
+  <%- include('partials/header') %>
 
-  <main class="container">
+  <main class="home-main">
     <h1>Chào mừng đến với Infinity Dormitory (InfiDorm)</h1>
     <p>Phiên bản demo: lưu tạm dữ liệu trên trình duyệt (localStorage).</p>
 
@@ -30,14 +26,22 @@
         <p>Sinh viên đã đăng ký có thể đăng nhập và xem thông tin.</p>
         <a class="btn" href="pages/student-login.html">Đăng nhập</a>
       </div>
-
-      <div class="card">
-        <h3>Quản lý</h3>
-        <p>Admin có thể xem danh sách sinh viên, xóa, xuất file.</p>
-        <a class="btn" href="pages/admin-login.html">Đăng nhập Quản lý</a>
-      </div>
     </section>
   </main>
+
+<section class="intro-section">
+  <div class="intro-content container">
+    <div class="intro-image">
+      <img src="/images/dormitory-intro.jpg" alt="Ký túc xá Infinity Dormitory" />
+    </div>
+    <div class="intro-text">
+      <h2>Giới thiệu về Infinity Dormitory</h2>
+      <p>
+        Infinity Dormitory (InfiDorm) là một ký túc xá hiện đại, tiện nghi với không gian thoáng đãng, an ninh đảm bảo, phục vụ sinh viên đại học bla bla bla bla bla blbal balbalb alblbllab alb-
+      </p>
+    </div>
+  </div>
+</section>
 
   <script src="/js/main.js"></script>
 </body>

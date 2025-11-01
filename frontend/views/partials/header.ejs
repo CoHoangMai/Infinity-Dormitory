@@ -1,0 +1,22 @@
+<header class="nav">
+  <a href="/" class="nav-left">
+    <img src="/images/infinity.svg" alt="InfiDorm logo" class="nav-logo">
+    <span class="nav-title">InfiDorm</span>
+  </a>
+
+  <div class="nav-links">
+    <% if (user && user.role === 'admin') { %>
+      <a href="/">Trang chủ</a>
+      <a href="/admin/dashboard">Quản lý KTX</a>
+      <a href="/logout">Đăng xuất</a>
+    <% } else if (user && user.role === 'student') { %>
+      <a href="/">Trang chủ</a>
+      <a href="/pages/student-dashboard.html">Thông tin cá nhân</a>
+      <a href="/logout">Đăng xuất</a>
+    <% } else { %>
+      <a href="/">Trang chủ</a>
+      <a href="/pages/register.html">Đăng ký KTX</a>
+      <a href="/pages/student-login.html">Đăng nhập</a>
+    <% } %>
+  </div>
+</header>
